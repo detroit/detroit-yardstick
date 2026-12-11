@@ -1,5 +1,11 @@
 # Detroit Yardstick Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-yardstick`](https://github.com/detroit/detroit/tree/master/plugins/detroit-yardstick). Its release tags there are named `detroit-yardstick-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-yardstick) /
 [Report Issue](http://github.com/rubyworks/detroit-yardstick/issues) /
 [Development](http://github.com/rubyworks/detroit-yardstick)
